@@ -7,13 +7,13 @@
 ## Скриншоты
 
 Главный экран:  
-![MainPage](assets/screenshots/MainPage.png)
+![MainPage](MainPage.png)
 
 Состояние OPEN:  
-![OpenStatus](assets/screenshots/OpenStatus.png)
+![OpenStatus](OpenStatus.png)
 
 Состояние CLOSED:  
-![CloseStatus](assets/screenshots/CloseStatus.png)
+![CloseStatus](CloseStatus.png)
 
 ---
 
