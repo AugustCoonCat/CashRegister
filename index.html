@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Vintage Cash Register</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="register">
+    <div class="top-panel">
+      <h1 class="brand">💰 Cash-O-Matic 1932</h1>
+      <div class="display" id="change-due">Welcome!</div>
+    </div>
+
+    <div class="input-section">
+      <label for="cash">Enter Cash:</label>
+      <input id="cash" type="text" placeholder="$0.00" />
+      <button id="purchase-btn" class="lever-btn">Convert</button>
+    </div>
+
+    <div class="handle" id="handle"></div>
+
+    <div class="side-panel">
+      <h3>Coin Values</h3>
+      <ul>
+        <li>PENNY — $0.01</li>
+        <li>NICKEL — $0.05</li>
+        <li>DIME — $0.10</li>
+        <li>QUARTER — $0.25</li>
+        <li>ONE — $1.00</li>
+        <li>FIVE — $5.00</li>
+        <li>TEN — $10.00</li>
+        <li>TWENTY — $20.00</li>
+        <li>HUNDRED — $100.00</li>
+      </ul>
+    </div>
+  </div>
+
+  <audio id="ding-sound" src="https://cdn.pixabay.com/download/audio/2022/03/15/audio_8b3f3f4d1e.mp3?filename=cash-register-ding-101973.mp3"></audio>
+  <script src="script.js"></script>
+</body>
+</html>
